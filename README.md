@@ -29,7 +29,6 @@ The first featured package in the catalog (`/catalog/lazarus4800fp322/`) provide
 - **Desktop Integration:** Optional script (`mci-filetype.sh`) to register the `.mci` file type and icon without requiring `sudo`.
 - **Built-in Verification:** Clear terminal commands for checking both **SHA256** hashes and **GnuPG** detached signatures (`.asc`).
 
----
 ### Quick install page: 
 
 
@@ -38,7 +37,6 @@ The first featured package in the catalog (`/catalog/lazarus4800fp322/`) provide
 
 ### Lazarus mint installer release files:
 🔗 [https://github.com/codebabel-appbag/Lazarus/releases/tag/installer%2Flinuxmint_similar](https://github.com/codebabel-appbag/Lazarus/releases/tag/installer%2Flinuxmint_similar)
----
 
 ## Security & Hardening
 
