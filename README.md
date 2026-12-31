@@ -31,8 +31,13 @@ The first featured package in the catalog (`/catalog/lazarus4800fp322/`) provide
 
 ---
 ### Quick install page: 
-### Lazarus mint installer repository:
+
+
+### Lazarus mint installer repository: 
+🔗 [https://github.com/codebabel-appbag/Lazarus/blob/main/installers/README.md](https://github.com/codebabel-appbag/Lazarus/blob/main/installers/README.md)
+
 ### Lazarus mint installer release files:
+🔗 [https://github.com/codebabel-appbag/Lazarus/releases/tag/installer%2Flinuxmint_similar](https://github.com/codebabel-appbag/Lazarus/releases/tag/installer%2Flinuxmint_similar)
 ---
 
 ## Security & Hardening
