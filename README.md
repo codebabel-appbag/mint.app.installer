@@ -8,6 +8,7 @@ Built with zero backend dependencies and a security-first mindset, it delivers f
 
 ---
 ### mint install page:
+🔗 [mint app installer page](https://mai-ecru.vercel.app/)
 ---
 
 ## Key Features
@@ -30,7 +31,7 @@ The first featured package in the catalog (`/catalog/lazarus4800fp322/`) provide
 - **Built-in Verification:** Clear terminal commands for checking both **SHA256** hashes and **GnuPG** detached signatures (`.asc`).
 
 ### Quick install page: 
-
+🔗 [mai:quick install page](https://mai-ecru.vercel.app/catalog/lazarus4800fp322/)
 
 ### Lazarus mint installer repository: 
 🔗 [https://github.com/codebabel-appbag/Lazarus/blob/main/installers/README.md](https://github.com/codebabel-appbag/Lazarus/blob/main/installers/README.md)
